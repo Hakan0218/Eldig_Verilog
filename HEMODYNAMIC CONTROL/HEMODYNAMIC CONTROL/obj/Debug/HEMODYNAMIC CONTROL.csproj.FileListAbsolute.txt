@@ -1,0 +1,10 @@
+C:\Users\zidanhakan\source\repos\HEMODYNAMIC CONTROL\HEMODYNAMIC CONTROL\bin\Debug\HEMODYNAMIC CONTROL.exe.config
+C:\Users\zidanhakan\source\repos\HEMODYNAMIC CONTROL\HEMODYNAMIC CONTROL\bin\Debug\HEMODYNAMIC CONTROL.exe
+C:\Users\zidanhakan\source\repos\HEMODYNAMIC CONTROL\HEMODYNAMIC CONTROL\bin\Debug\HEMODYNAMIC CONTROL.pdb
+C:\Users\zidanhakan\source\repos\HEMODYNAMIC CONTROL\HEMODYNAMIC CONTROL\obj\Debug\HEMODYNAMIC CONTROL.csproj.AssemblyReference.cache
+C:\Users\zidanhakan\source\repos\HEMODYNAMIC CONTROL\HEMODYNAMIC CONTROL\obj\Debug\HEMODYNAMIC_CONTROL.Form1.resources
+C:\Users\zidanhakan\source\repos\HEMODYNAMIC CONTROL\HEMODYNAMIC CONTROL\obj\Debug\HEMODYNAMIC_CONTROL.Properties.Resources.resources
+C:\Users\zidanhakan\source\repos\HEMODYNAMIC CONTROL\HEMODYNAMIC CONTROL\obj\Debug\HEMODYNAMIC CONTROL.csproj.GenerateResource.cache
+C:\Users\zidanhakan\source\repos\HEMODYNAMIC CONTROL\HEMODYNAMIC CONTROL\obj\Debug\HEMODYNAMIC CONTROL.csproj.CoreCompileInputs.cache
+C:\Users\zidanhakan\source\repos\HEMODYNAMIC CONTROL\HEMODYNAMIC CONTROL\obj\Debug\HEMODYNAMIC CONTROL.exe
+C:\Users\zidanhakan\source\repos\HEMODYNAMIC CONTROL\HEMODYNAMIC CONTROL\obj\Debug\HEMODYNAMIC CONTROL.pdb

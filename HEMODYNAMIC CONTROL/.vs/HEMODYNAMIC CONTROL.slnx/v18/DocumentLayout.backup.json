@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zidanhakan\\source\\repos\\HEMODYNAMIC CONTROL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9277F3B-1513-4CB4-9BAC-5468557012A7}|HEMODYNAMIC CONTROL\\HEMODYNAMIC CONTROL.csproj|c:\\users\\zidanhakan\\source\\repos\\hemodynamic control\\hemodynamic control\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9277F3B-1513-4CB4-9BAC-5468557012A7}|HEMODYNAMIC CONTROL\\HEMODYNAMIC CONTROL.csproj|solutionrelative:hemodynamic control\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9277F3B-1513-4CB4-9BAC-5468557012A7}|HEMODYNAMIC CONTROL\\HEMODYNAMIC CONTROL.csproj|c:\\users\\zidanhakan\\source\\repos\\hemodynamic control\\hemodynamic control\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9277F3B-1513-4CB4-9BAC-5468557012A7}|HEMODYNAMIC CONTROL\\HEMODYNAMIC CONTROL.csproj|solutionrelative:hemodynamic control\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\zidanhakan\\source\\repos\\HEMODYNAMIC CONTROL\\HEMODYNAMIC CONTROL\\Program.cs",
+              "RelativeDocumentMoniker": "HEMODYNAMIC CONTROL\\Program.cs",
+              "ToolTip": "C:\\Users\\zidanhakan\\source\\repos\\HEMODYNAMIC CONTROL\\HEMODYNAMIC CONTROL\\Program.cs",
+              "RelativeToolTip": "HEMODYNAMIC CONTROL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T02:13:25.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\zidanhakan\\source\\repos\\HEMODYNAMIC CONTROL\\HEMODYNAMIC CONTROL\\Form1.cs",
+              "RelativeDocumentMoniker": "HEMODYNAMIC CONTROL\\Form1.cs",
+              "ToolTip": "C:\\Users\\zidanhakan\\source\\repos\\HEMODYNAMIC CONTROL\\HEMODYNAMIC CONTROL\\Form1.cs",
+              "RelativeToolTip": "HEMODYNAMIC CONTROL\\Form1.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAQwEQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T02:09:04.541Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
